@@ -1,6 +1,6 @@
 {
   "name": "@mapconductor/js-for-googlemaps",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Framework-independent Google Maps provider core for MapConductor (shared by react-for-googlemaps and vue-for-googlemaps)",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "@googlemaps/js-api-loader": "^2.1.3",
-    "@mapconductor/js-sdk-core": "^0.5.0"
+    "@mapconductor/js-sdk-core": "^0.5.2"
   },
   "devDependencies": {
     "@types/google.maps": "^3.67.1",
